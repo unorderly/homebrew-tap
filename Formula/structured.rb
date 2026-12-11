@@ -1,7 +1,7 @@
 class Structured < Formula
   desc "CLI for Structured, the daily planner"
   homepage "https://structured.app"
-  version "1.0.0"
+  version "1.0.1"
   license :cannot_represent
 
   # Building from source needs SSH access to the private repository.
@@ -15,18 +15,18 @@ class Structured < Formula
   on_macos do
     depends_on macos: :sonoma
     depends_on arch: :arm64
-    url "https://github.com/unorderly/homebrew-tap/releases/download/structured-v1.0.0/structured-darwin-arm64"
-    sha256 "f89794e68ac7ecdb0dc638d918de40406af06e0f44e5d39b66e6977d93bfe4a8"
+    url "https://github.com/unorderly/homebrew-tap/releases/download/structured-v1.0.1/structured-darwin-arm64"
+    sha256 "1b8dc32a42b7f98ca40ef67cdeebce6787211cb6a9afcced3672458a87d75bd7"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/unorderly/homebrew-tap/releases/download/structured-v1.0.0/structured-linux-arm64"
-      sha256 "660c4c873825198357faae75a32a213bf18682c4ecc4da2eec0dc431e259dea4"
+      url "https://github.com/unorderly/homebrew-tap/releases/download/structured-v1.0.1/structured-linux-arm64"
+      sha256 "ecb913df4b59948fd5ededd5da88670c71f15c824c4c25540bb6218e1926c272"
     end
     on_intel do
-      url "https://github.com/unorderly/homebrew-tap/releases/download/structured-v1.0.0/structured-linux-x64"
-      sha256 "e596552f146972247cc71dde7cf5acd3971b31e7b743754d5fcceb8053295870"
+      url "https://github.com/unorderly/homebrew-tap/releases/download/structured-v1.0.1/structured-linux-x64"
+      sha256 "d746711828403ecd1a70f0a3054853da71d5fd6eca0d7e9561cb01d81a5ece60"
     end
   end
 
